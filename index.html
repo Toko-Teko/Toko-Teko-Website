@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teh Otentik Nusantara | Premium Gold Edition</title>
+    
+    <meta name="description" content="Teh Otentik Nusantara – Eksklusif teh asli Indonesia dari dataran tinggi pilihan. Menghadirkan rasa premium dengan sentuhan Gold Elegant.">
+    <meta property="og:title" content="Teh Otentik Nusantara | Premium Tea Brand">
+    <meta property="og:description" content="Kenali keaslian rasa teh Nusantara yang sesungguhnya.">
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=Teh+Premium+Nusantara">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightboxImage">
+    </div>
+
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <i class="fas fa-cart-arrow-down modal-icon"></i>
+            <h3 id="modalProductName"></h3>
+            <p>Produk telah dimasukkan ke dalam keranjang. Lanjutkan ke halaman Checkout (Simulasi).</p>
+            <a href="#" class="cta-button primary" style="width: 100%; text-align: center; margin-top: 15px;">
+                Checkout Sekarang
+            </a>
+        </div>
+    </div>
+
+    <header class="header-transparent">
+        <nav class="container">
+            <div class="logo">Teh Otentik Nusantara</div>
+            <ul>
+                <li><a href="#produk">Produk</a></li>
+                <li><a href="#sejarah">Edukasi</a></li>
+                <li><a href="#galeri">Galeri</a></li>
+                <li><a href="#testimoni">Ulasan</a></li>
+                <li><a href="#kontak" class="nav-cta">Pesan</a></li>
+            </ul>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="video-container">
+            <video autoplay loop muted playsinline poster="https://via.placeholder.com/1920x1080/355E3B/FFFFFF?text=Kebun+Teh+Poster">
+                <source src="https://assets.mixkit.co/videos/preview/mixkit-tea-plantation-landscape-2415-large.mp4" type="video/mp4">
+            </video>
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content container" data-aos="fade-up">
+            <h1>Elegansi Rasa Abadi</h1>
+            <h2>Keaslian Teh Nusantara, Sentuhan Gold Elegance.</h2>
+            <div class="hero-ctas">
+                <a href="#produk" class="cta-button primary">Jelajahi Koleksi Premium</a>
+                <a href="#sejarah" class="cta-button secondary">Pelajari Filosofi</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="about-us-section container">
+        <h2 data-aos="fade-up">Filosofi Kami: Kualitas & Komitmen</h2>
+        <div class="philosophy-points">
+            <div class="philosophy-card" data-aos="fade-right">
+                <i class="fas fa-eye"></i>
+                <h3>Visi</h3>
+                <p>Menjadi Duta Teh Premium Indonesia yang diakui secara global, melestarikan kebun teh warisan Nusantara dengan standar kualitas tertinggi.</p>
+            </div>
+            <div class="philosophy-card" data-aos="fade-left">
+                <i class="fas fa-bullseye"></i>
+                <h3>Misi</h3>
+                <p>Mendukung kesejahteraan petani, menerapkan metode panen berkelanjutan, dan menghadirkan pengalaman minum teh eksklusif untuk dunia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk" class="product-showcase container">
+        <h2 data-aos="fade-up">Koleksi Signature Gold</h2>
+        <div class="product-grid">
+            <div class="product-card" data-aos="fade-up" data-product-name="Teh Hitam Jawa Priangan">
+                <img src="https://via.placeholder.com/300x200/355E3B/C2A878?text=Black+Tea+Premium" alt="Teh Hitam Jawa">
+                <h3>Teh Hitam Jawa Priangan</h3>
+                <p class="price">Rp155.000</p>
+                <p class="description">Aroma coklat dan malt yang kompleks dari kebun pegunungan pilihan.</p>
+                <button class="cta-button product-cta buy-button">Beli Sekarang</button>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="150" data-product-name="Teh Hijau Sukabumi Emerald">
+                <img src="https://via.placeholder.com/300x200/5B7648/C2A878?text=Green+Tea+Premium" alt="Teh Hijau Sukabumi">
+                <h3>Teh Hijau Sukabumi Emerald</h3>
+                <p class="price">Rp185.000</p>
+                <p class="description">Segar, umami, dengan notes manis lembut. Dipetik secara *hand-rolled*.</p>
+                <button class="cta-button product-cta buy-button">Beli Sekarang</button>
+            </div>
+            <div class="product-card" data-aos="fade-up" data-aos-delay="300" data-product-name="Silver Needle Wonosobo">
+                <img src="https://via.placeholder.com/300x200/F7F3E9/355E3B?text=White+Tea+Premium" alt="Teh Putih Wonosobo">
+                <h3>Silver Needle Wonosobo</h3>
+                <p class="price">Rp320.000</p>
+                <p class="description">Pucuk premium dengan rasa madu dan *delicate*. Koleksi paling eksklusif.</p>
+                <button class="cta-button product-cta buy-button">Beli Sekarang</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="sejarah" class="history-education-section">
+        <div class="container content-wrapper">
+            <div class="history-text" data-aos="fade-right">
+                <h2>The Origin: Warisan Teh Abad ke-19</h2>
+                <p>Kami melacak kembali jejak teh ke perkebunan peninggalan era kolonial di Jawa dan Sumatera. Filosofi kami adalah merawat tradisi *orthodox* yang menghasilkan kualitas daun terbaik, mempertahankan DNA rasa teh asli Nusantara.</p>
+                
+                <div class="key-facts">
+                    <div class="fact-item"><i class="fas fa-trophy"></i><span>Metode Orthodox</span></div>
+                    <div class="fact-item"><i class="fas fa-map-marked-alt"></i><span>Dataran Tinggi Vulkanik</span></div>
+                    <div class="fact-item"><i class="fas fa-hand-paper"></i><span>100% Hand-Picked</span></div>
+                </div>
+            </div>
+            <div class="history-image" data-aos="fade-left">
+                <img src="https://via.placeholder.com/500x350/C2A878/355E3B?text=Warisan+Teh+Nusantara" alt="Ilustrasi Sejarah Teh">
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="gallery-section container">
+        <h2 data-aos="fade-up">Eksklusivitas dalam Visual</h2>
+        <div class="gallery-grid">
+            <img src="https://via.placeholder.com/400/5B7648/FFFFFF?text=Packaging+Premium" alt="Kemasan Teh" class="gallery-item" data-aos="zoom-in" data-aos-delay="100">
+            <img src="https://via.placeholder.com/400/C2A878/FFFFFF?text=Penyajian+Eksklusif" alt="Penyajian Teh" class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+            <img src="https://via.placeholder.com/400/355E3B/FFFFFF?text=Daun+Teh+Segar" alt="Daun Segar" class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+            <img src="https://via.placeholder.com/400/F7F3E9/355E3B?text=Proses+Pemetikan" alt="Pemetikan" class="gallery-item" data-aos="zoom-in" data-aos-delay="400">
+        </div>
+    </section>
+
+    <section id="testimoni" class="testimonials-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Ulasan Eksklusif Pelanggan</h2>
+            <div class="slider-container" data-aos="fade-up">
+                <div class="testimonial-slider">
+                    <div class="testimonial-card">
+                        <img src="https://via.placeholder.com/80/C2A878/333333?text=A" alt="Avatar" class="avatar">
+                        <p class="quote">"Sebuah pengalaman yang menenangkan. Teh Hitam Priangan ini memiliki *body* yang kuat namun lembut di lidah. Sangat premium."</p>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="author">- Adrian, Jakarta Selatan</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="https://via.placeholder.com/80/355E3B/C2A878?text=B" alt="Avatar" class="avatar">
+                        <p class="quote">"Silver Needle-nya tak tertandingi. Aroma melati yang sangat halus dan rasa manis alami. Layak mendapatkan setiap rupiahnya!"</p>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        <p class="author">- Clarissa, Surabaya</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <img src="https://via.placeholder.com/80/F7F3E9/355E3B?text=C" alt="Avatar" class="avatar">
+                        <p class="quote">"Pelayanan cepat dan kemasan yang mewah. Saya merasa sedang menikmati teh dari brand internasional. Salut untuk Teh Nusantara!"</p>
+                        <div class="rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="author">- Bayu, Bali</p>
+                    </div>
+                </div>
+                <div class="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="contact-form-section">
+        <div class="container">
+            <h2 data-aos="fade-up">Hubungi Kami (Layanan Eksklusif)</h2>
+            <form id="contactForm" class="contact-form" data-aos="fade-up" data-aos-delay="150">
+                <div class="form-group">
+                    <label for="nama"><i class="fas fa-user"></i> Nama Lengkap:</label>
+                    <input type="text" id="nama" name="nama" required>
+                </div>
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="pesan"><i class="fas fa-comment-alt"></i> Pesan (Min. 20 karakter):</label>
+                    <textarea id="pesan" name="pesan" rows="5" required minlength="20"></textarea>
+                </div>
+                <button type="submit" class="cta-button primary">Kirim Permintaan Layanan</button>
+                <div id="formMessage" class="form-message" style="display: none;"></div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-col" data-aos="fade-up">
+                <h4>Teh Otentik Nusantara</h4>
+                <p class="slogan">Crafting Indonesian Heritage Since 2025.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://wa.me/6281234567890" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                <h4>Informasi Cepat</h4>
+                <ul>
+                    <li><a href="#produk">Koleksi</a></li>
+                    <li><a href="#sejarah">Edukasi & Sejarah</a></li>
+                    <li><a href="#kontak">Kontak Bisnis</a></li>
+                    <li><a href="#">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                <h4>Hubungi Kami</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Kawasan Perkebunan Teh No. 1, Jawa Barat</p>
+                <p><i class="fas fa-phone-alt"></i> +62 812 XXXX 9090</p>
+                <p><i class="fas fa-envelope"></i> info@tehnusantara.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2025 Teh Otentik Nusantara. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    
+    <script src="script.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+</html>
